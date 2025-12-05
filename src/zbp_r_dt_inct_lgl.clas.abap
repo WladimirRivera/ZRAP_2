@@ -1,0 +1,9 @@
+CLASS zbp_r_dt_inct_lgl DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zr_dt_inct_lgl.
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZBP_R_DT_INCT_LGL IMPLEMENTATION.
+ENDCLASS.
