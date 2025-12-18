@@ -305,6 +305,84 @@ CLASS lhc_Incident IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD get_global_authorizations.
+*  ejemplo de autorizaciones globales por usuario
+*     data(lv_technical_name) = cl_abap_context_info=>get_user_technical_name( ).
+*
+*     "lv_technical_name = 'DIFFERENT_USER'.
+*
+*     if requested_authorizations-%create eq if_abap_behv=>mk-on.
+*
+*     if lv_technical_name eq 'CB9980007474'.
+*
+*     result-%create = if_abap_behv=>auth-allowed.
+*
+*     else.
+*
+*     result-%create = if_abap_behv=>auth-unauthorized.
+*
+*     append value #( %msg = NEW /dmo/cm_flight_messages( textid = /dmo/cm_flight_messages=>not_authorized
+*
+*     severity = if_abap_behv_message=>severity-error )
+*
+*     %global = if_abap_behv=>mk-on ) TO reported-travel.
+*
+*     endif.
+*
+*     endif.
+*
+*
+*
+*
+*
+*     if requested_authorizations-%update eq if_abap_behv=>mk-on or
+*
+*     requested_authorizations-%action-Edit eq if_abap_behv=>mk-on.
+*
+*     if lv_technical_name eq 'CB9980007474'.
+*
+*     result-%update = if_abap_behv=>auth-allowed.
+*
+*     result-%action-Edit = if_abap_behv=>auth-allowed.
+*
+*     else.
+*
+*     result-%update = if_abap_behv=>auth-unauthorized.
+*
+*     result-%action-Edit = if_abap_behv=>auth-unauthorized.
+*
+*     append value #( %msg = NEW /dmo/cm_flight_messages( textid = /dmo/cm_flight_messages=>not_authorized
+*
+*     severity = if_abap_behv_message=>severity-error )
+*
+*     %global = if_abap_behv=>mk-on ) TO reported-travel.
+*
+*     endif.
+*
+*     endif.
+*
+*
+*
+*
+*
+*     if requested_authorizations-%delete eq if_abap_behv=>mk-on.
+*
+*     if lv_technical_name eq 'CB9980007474'.
+*
+*     result-%delete = if_abap_behv=>auth-allowed.
+*
+*     else.
+*
+*     result-%delete = if_abap_behv=>auth-unauthorized.
+*
+*     append value #( %msg = NEW /dmo/cm_flight_messages( textid = /dmo/cm_flight_messages=>not_authorized
+*
+*     severity = if_abap_behv_message=>severity-error )
+*
+*     %global = if_abap_behv=>mk-on ) TO reported-travel.
+*
+*     endif.
+*
+*     endif.
   ENDMETHOD.
 
   METHOD get_instance_authorizations.
